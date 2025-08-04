@@ -1,0 +1,164 @@
+﻿@import url('root.css');
+
+.loader-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Darker background for more emphasis */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1500; /* Ensure it's above other elements */
+}
+
+/* Loader CSS (as you already have) */
+.loader {
+    position: relative;
+    width: 130px;
+    height: 100px;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(#388e3c, #388e3c), /* Dark Green */
+    linear-gradient(#66bb6a, #81c784), /* Light Green */
+    linear-gradient(#66bb6a, #81c784); /* Light Green */
+    background-size: 80px 70px, 30px 50px, 30px 30px;
+    background-position: 0 0, 80px 20px, 100px 40px;
+}
+
+    .loader:after {
+        content: "";
+        position: absolute;
+        bottom: 10px;
+        left: 12px;
+        width: 10px;
+        height: 10px;
+        background: #fff;
+        border-radius: 50%;
+        box-sizing: content-box;
+        border: 10px solid #000;
+        box-shadow: 78px 0 0 -10px #fff, 78px 0 #000;
+        animation: wheelSk 0.75s ease-in infinite alternate;
+    }
+
+    .loader:before {
+        content: "";
+        position: absolute;
+        right: 100%;
+        top: 0px;
+        height: 70px;
+        width: 70px;
+        background-image: linear-gradient(#ff3d00 45px, transparent 0), /* Red gradient */
+        linear-gradient(#ff7043 45px, transparent 0), /* Lighter red gradient */
+        linear-gradient(#ff3d00 45px, transparent 0); /* Red gradient */
+        background-repeat: no-repeat;
+        background-size: 30px 4px;
+        background-position: 0px 11px, 8px 35px, 0px 60px;
+        animation: lineDropping 0.75s linear infinite;
+    }
+
+    /* Adding the "ITMS" text to the loader's body */
+    .loader .truck-body-text {
+        position: absolute;
+        top: 35%; /* Adjust this value to center vertically */
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 16px;
+        font-weight: bold;
+        color: #fff; /* White text */
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Optional shadow for better visibility */
+        z-index: 2;
+    }
+
+.itms-primarybtn {
+    background-color: var(--Primary) !important;
+    border-color: var(--Primary) !important;
+    border-color: var(--Primary) !important;
+    color:var(--White) !important;
+}
+
+    .itms-primarybtn:hover {
+        background-color: var(--PrimaryHover) !important;
+        color: var(--Primary) !important;
+    }
+
+@keyframes wheelSk {
+    0%, 50%, 100% {
+        transform: translatey(0)
+    }
+
+    30%, 90% {
+        transform: translatey(-3px)
+    }
+}
+
+@keyframes lineDropping {
+    0% {
+        background-position: 100px 11px, 115px 35px, 105px 60px;
+        opacity: 1;
+    }
+
+    50% {
+        background-position: 0px 11px, 20px 35px, 5px 60px
+    }
+
+    60% {
+        background-position: -30px 11px, 0px 35px, -10px 60px
+    }
+
+    75%, 100% {
+        background-position: -30px 11px, -30px 35px, -30px 60px;
+        opacity: 0;
+    }
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+    font-family: Inter, sans-serif;
+}
+
+[dir="ltr"] .dropdown-menu {
+    text-align: left !important;
+}
+
+[dir="rtl"] .dropdown-menu {
+    text-align:right !important;
+}
+[dir="ltr"] .dropdown-item > i {
+    margin-right: 0.5rem; /* space between icon and text */
+    margin-left: 0;
+}
+
+[dir="rtl"] .dropdown-item > i {
+    margin-left: 0.5rem;
+    margin-right: 0;
+}
+ul {
+    padding-inline-start: 0px;
+    padding-inline-end: 0px;
+}
+.itms-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 0 solid #d9dee3;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 6px 0 rgba(67, 89, 113, 0.12);
+}
+.itms-card-body {
+    flex: 1 1 auto;
+    padding: 1.5rem 1.5rem;
+}
+
+.itms-table-head th{
+    background-color: var(--Primary);
+    color:var(--White);
+}
+
+

@@ -1,0 +1,110 @@
+﻿/*@import url('inter.css');*/
+@import url('../lib/inter-4.0/web/inter.css');
+
+:root {
+    --Primary: #0F7361;
+    --Primary1: #0ABB70;
+    --Primary2: #0F7361;
+    --PrimaryHover: #ebfef3;
+    --White: #FFF;
+    --Black: #000;
+    --Green-50: #ebfef3; /* Base color */
+    --Green-100: #d0fbe1;
+    --Green-200: #a4f6c8;
+    --Green-300: #6aebac;
+    --Green-400: #2fd88a;
+    --Green-500: #0abb70; /* Light version */
+    --Green-600: #009b5d;
+    --Green-700: #007c4e;
+    --Green-800: #03623e;
+    --Green-900: #045035;
+    --Green-950: #012d1f; /* Dark version */
+
+    --Blue-50: #eff4ff; /* Base color */
+    --Blue-100: #dbe5fe;
+    --Blue-200: #c0d3fd;
+    --Blue-300: #94b8fc;
+    --Blue-400: #6292f8;
+    --Blue-500: #406df4; /* Light version */
+    --Blue-600: #274be9;
+    --Blue-700: #1f37d6;
+    --Blue-800: #202fad;
+    --Blue-900: #1f2d89;
+    --Blue-950: #181d53; /* Dark version */
+
+    --Yellow-50: #ffffea; /* Base color */
+    --Yellow-100: #fffdc5;
+    --Yellow-200: #fffb85;
+    --Yellow-300: #fff346;
+    --Yellow-400: #ffe51b;
+    --Yellow-500: #f9c200; /* Light version */
+    --Yellow-600: #e29a00;
+    --Yellow-700: #bb6e02;
+    --Yellow-800: #985508;
+    --Yellow-900: #7c450b;
+    --Yellow-950: #482400; /* Dark version */
+
+    --Background-Color-Light: #f8f9fa;
+    --Background-Color: #E4E9F1;
+    --Content-Background-Color: #F5F5F9;
+    --Hind-Text-Color: #757575;
+    --Neutral-1: #141518;
+    --Neutral-2: #4B4B4B;
+    --Neutral-3: #8E8E8E;
+    --Neutral-4: #CACACA;
+    --Neutral-5: #E1E1E1;
+    --Neutral-6: #EEE;
+    --Neutral-7: #F5F5F5;
+    --Neutral-8: #FFF;
+    --Acknowledge-Color-50: #f0fdf3;
+    --Acknowledge-Color-100: #dcfce4;
+    --Acknowledge-Color-200: #bcf6cb;
+    --Acknowledge-Color-300: #88eda3;
+    --Acknowledge-Color-400: #4cdc75;
+    --Acknowledge-Color-500: #29d75a;
+    --Acknowledge-Color-600: #18a13f;
+    --Acknowledge-Color-700: #177e34;
+    --Acknowledge-Color-800: #17642d;
+    --Acknowledge-Color-900: #155228;
+    --Acknowledge-Color-950: #062d13;
+    --Success-Color-50: #f0fdf3;
+    --Success-Color-100: #dcfce4;
+    --Success-Color-200: #bcf6cb;
+    --Success-Color-300: #88eda3;
+    --Success-Color-400: #4cdc75;
+    --Success-Color-500: #29d75a;
+    --Success-Color-600: #18a13f;
+    --Success-Color-700: #177e34;
+    --Success-Color-800: #17642d;
+    --Success-Color-900: #155228;
+    --Success-Color-950: #062d13;
+    --Warning-Color-50: #f0fdf3;
+    --Warning-Color-100: #dcfce4;
+    --Warning-Color-200: #bcf6cb;
+    --Warning-Color-300: #88eda3;
+    --Warning-Color-400: #4cdc75;
+    --Warning-Color-500: #29d75a;
+    --Warning-Color-600: #18a13f;
+    --Warning-Color-700: #177e34;
+    --Warning-Color-800: #17642d;
+    --Warning-Color-900: #155228;
+    --Warning-Color-950: #062d13;
+    --Danger-Color-50: #f0fdf3;
+    --Danger-Color-100: #dcfce4;
+    --Danger-Color-200: #bcf6cb;
+    --Danger-Color-300: #88eda3;
+    --Danger-Color-400: #4cdc75;
+    --Danger-Color-500: #29d75a;
+    --Danger-Color-600: #18a13f;
+    --Danger-Color-700: #177e34;
+    --Danger-Color-800: #17642d;
+    --Danger-Color-900: #155228;
+    --Danger-Color-950: #062d13;
+    --itms-font-size-12: 12px;
+    --itms-font-size-14: 14px;
+    --itms-font-size-16: 16px;
+    --itms-font-size-24: 24px;
+    --itms-font-size-20: 20px;
+    --itms-font-weight-400: 400;
+    --itms-font-weight-600: 600;
+}

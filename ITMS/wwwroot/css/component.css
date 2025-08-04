@@ -1,0 +1,96 @@
+﻿.itms-input {
+    height: 35px;
+    font-size: var(--itms-font-size-14) !important;
+    border: 1px solid var(--Primary);
+    position: relative;
+    margin: 0 auto;
+    outline: none !important;
+}
+
+    .itms-input:focus {
+        border: 2px solid var(--Primary);
+        box-shadow: 0 2px 12px rgba(15, 115, 97, 0.25);
+    }
+
+.itms-input-group {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.itms-input-no-border {
+    height: 35px;
+    font-size: var(--itms-font-size-14) !important;
+    border: none;
+    position: relative;
+    margin: 0 auto;
+    outline: none !important;
+}
+
+.itms-input-no-border:focus {
+    border: none;
+    box-shadow: none;
+}
+
+.itms-input-no-border-group {
+    margin-bottom: 0px;
+    position: relative;
+}
+
+.itms-label {
+    position: absolute;
+    top: 12px;
+    padding: 0 4px;
+    height: 14px;
+    line-height: 14px;
+    font-size: var(--itms-font-size-12);
+    font-weight: normal;
+    background-color: transparent;
+    color: var(--Primary2);
+    cursor: text;
+    transition: all .15s ease-in-out;
+}
+
+[dir="ltr"] .itms-label {
+    text-align: left !important;
+    left: 12px;
+}
+
+[dir="rtl"] .itms-label {
+    text-align: right !important;
+    right: 12px;
+}
+
+/* Float label on focus or if value exists */
+.itms-input:focus + .itms-label,
+.itms-input.has-value + .itms-label {
+    top: -6px;
+    background-color: var(--White);
+    color: var(--Primary);
+}
+.itms-error input {
+    border-color: red !important;
+    color: red !important;
+}
+
+.itms-error label {
+    color: red !important;
+}
+.input-with-icon {
+    position: relative;
+}
+
+    .input-with-icon .input-placeholder-icon {
+        position: absolute;
+        top: 50%;
+        left: 10px;
+        transform: translateY(-50%);
+        color: #888;
+        pointer-events: none;
+        font-size: 14px;
+        z-index:2;
+    }
+
+    .input-with-icon input {
+        padding-left: 35px; /* Extra space for icon */
+    }
+

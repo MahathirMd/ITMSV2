@@ -1,0 +1,849 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\ITMS\\ITMS\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\ITMS.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ITMS.pcfyv3wfi7.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\css\\common.css",
+      "PackagePath": "staticwebassets\\css\\common.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\css\\component.css",
+      "PackagePath": "staticwebassets\\css\\component.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\css\\filter.css",
+      "PackagePath": "staticwebassets\\css\\filter.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\css\\layout.css",
+      "PackagePath": "staticwebassets\\css\\layout.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\css\\login.css",
+      "PackagePath": "staticwebassets\\css\\login.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\css\\root.css",
+      "PackagePath": "staticwebassets\\css\\root.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\gif\\Truckdelivery.gif",
+      "PackagePath": "staticwebassets\\gif\\Truckdelivery.gif"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\gif\\failedGif.gif",
+      "PackagePath": "staticwebassets\\gif\\failedGif.gif"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\gif\\orderbookingnew.gif",
+      "PackagePath": "staticwebassets\\gif\\orderbookingnew.gif"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\gif\\preloader-eod.gif",
+      "PackagePath": "staticwebassets\\gif\\preloader-eod.gif"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\gif\\successGif.gif",
+      "PackagePath": "staticwebassets\\gif\\successGif.gif"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\gif\\waybillcreatenew.gif",
+      "PackagePath": "staticwebassets\\gif\\waybillcreatenew.gif"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\User\\usermaster.js",
+      "PackagePath": "staticwebassets\\js\\User\\usermaster.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\common.js",
+      "PackagePath": "staticwebassets\\js\\common.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\dropdowncomponent.js",
+      "PackagePath": "staticwebassets\\js\\dropdowncomponent.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\filter.js",
+      "PackagePath": "staticwebassets\\js\\filter.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\inputcomponent.js",
+      "PackagePath": "staticwebassets\\js\\inputcomponent.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\layout.js",
+      "PackagePath": "staticwebassets\\js\\layout.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\layoutOld.js",
+      "PackagePath": "staticwebassets\\js\\layoutOld.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\login.js",
+      "PackagePath": "staticwebassets\\js\\login.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\js\\table.js",
+      "PackagePath": "staticwebassets\\js\\table.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\Inter.ttc",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\Inter.ttc"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\InterVariable-Italic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\InterVariable-Italic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\InterVariable.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\InterVariable.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-Black.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-Black.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-BlackItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-BlackItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-Bold.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-Bold.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-BoldItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-BoldItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraBold.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraBold.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraBoldItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraBoldItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraLight.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraLight.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraLightItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-ExtraLightItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-Italic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-Italic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-Light.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-Light.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-LightItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-LightItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-Medium.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-Medium.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-MediumItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-MediumItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-Regular.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-Regular.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-SemiBold.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-SemiBold.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-SemiBoldItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-SemiBoldItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-Thin.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-Thin.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\Inter-ThinItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\Inter-ThinItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Black.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Black.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-BlackItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-BlackItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Bold.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Bold.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-BoldItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-BoldItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraBold.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraBold.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraBoldItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraBoldItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraLight.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraLight.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraLightItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ExtraLightItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Italic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Italic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Light.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Light.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-LightItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-LightItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Medium.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Medium.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-MediumItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-MediumItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Regular.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Regular.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-SemiBold.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-SemiBold.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-SemiBoldItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-SemiBoldItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Thin.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-Thin.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ThinItalic.otf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\otf\\InterDisplay-ThinItalic.otf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-Black.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-Black.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-BlackItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-Bold.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-Bold.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-BoldItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraBold.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraLight.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-Italic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-Italic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-Light.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-Light.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-LightItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-Medium.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-Medium.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-MediumItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-Regular.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-Regular.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-SemiBold.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-Thin.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-Thin.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\Inter-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\Inter-ThinItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Black.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Black.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-BlackItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Bold.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Bold.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-BoldItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraBold.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraLight.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Italic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Italic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Light.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Light.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-LightItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Medium.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Medium.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-MediumItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Regular.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Regular.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-SemiBold.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Thin.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-Thin.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\extras\\ttf\\InterDisplay-ThinItalic.ttf"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\help.txt",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\help.txt"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-Black.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-Black.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-BlackItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-BlackItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-Bold.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-Bold.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-BoldItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-BoldItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-ExtraBold.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-ExtraBold.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-ExtraBoldItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-ExtraBoldItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-ExtraLight.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-ExtraLight.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-ExtraLightItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-ExtraLightItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-Italic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-Italic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-Light.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-Light.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-LightItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-LightItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-Medium.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-Medium.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-MediumItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-MediumItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-Regular.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-Regular.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-SemiBold.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-SemiBold.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-SemiBoldItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-SemiBoldItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-Thin.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-Thin.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\Inter-ThinItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\Inter-ThinItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-Black.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-Black.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-BlackItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-BlackItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-Bold.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-Bold.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-BoldItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-BoldItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-ExtraBold.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-ExtraBold.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-ExtraBoldItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-ExtraBoldItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-ExtraLight.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-ExtraLight.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-ExtraLightItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-ExtraLightItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-Italic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-Italic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-Light.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-Light.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-LightItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-LightItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-Medium.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-Medium.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-MediumItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-MediumItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-Regular.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-Regular.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-SemiBold.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-SemiBold.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-SemiBoldItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-SemiBoldItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-Thin.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-Thin.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterDisplay-ThinItalic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterDisplay-ThinItalic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterVariable-Italic.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterVariable-Italic.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\InterVariable.woff2",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\InterVariable.woff2"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\Inter-4.0\\web\\inter.css",
+      "PackagePath": "staticwebassets\\lib\\Inter-4.0\\web\\inter.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\Vector.png",
+      "PackagePath": "staticwebassets\\logo\\Vector.png"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\bookin_group.png",
+      "PackagePath": "staticwebassets\\logo\\bookin_group.png"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\booking_icons.png",
+      "PackagePath": "staticwebassets\\logo\\booking_icons.png"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\download_arrow.png",
+      "PackagePath": "staticwebassets\\logo\\download_arrow.png"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\fileupload.png",
+      "PackagePath": "staticwebassets\\logo\\fileupload.png"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\logo.png",
+      "PackagePath": "staticwebassets\\logo\\logo.png"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\personlogo_min.png",
+      "PackagePath": "staticwebassets\\logo\\personlogo_min.png"
+    },
+    {
+      "Id": "E:\\ITMS\\ITMS\\wwwroot\\logo\\truck.png",
+      "PackagePath": "staticwebassets\\logo\\truck.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ITMS.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ITMS.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ITMS.props",
+      "PackagePath": "build\\ITMS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ITMS.props",
+      "PackagePath": "buildMultiTargeting\\ITMS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ITMS.props",
+      "PackagePath": "buildTransitive\\ITMS.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

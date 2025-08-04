@@ -1,0 +1,56 @@
+@charset "UTF-8";
+/* Importing Inter font (if not already added) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+*,
+::after,
+::before {
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+    width: 2px;
+    height: 10px;
+}
+
+    ::-webkit-scrollbar:hover {
+        width: 4px;
+        height: 4px;
+    }
+
+::-webkit-scrollbar-thumb {
+    background: var(--Neutral-4);
+    border-radius: 10px;
+}
+
+html {
+    font-size: var(--itms-font-size-14);
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    font-size: var(--itms-font-size-14);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: var(--itms-font-size-12);
+        font-family: 'Inter', sans-serif;
+    }
+
+    body {
+        font-size: var(--itms-font-size-12);
+        font-family: 'Inter', sans-serif;
+        margin: 0;
+        background-repeat: no-repeat;
+        background-position: center bottom;
+        background-size: cover;
+        box-sizing: border-box;
+    }
+}

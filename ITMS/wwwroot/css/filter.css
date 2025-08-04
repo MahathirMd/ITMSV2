@@ -1,0 +1,476 @@
+﻿/* Enhanced Filter Container with Fixed Height and Scrolling */
+.filter-container {
+    margin-top: 15px;
+    display: block;
+    max-height: 400px; /* Fixed height for filter section */
+    overflow-y: auto; /* Scrollable when content exceeds height */
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background: #fff;
+}
+
+    /* Custom scrollbar for filter container */
+    .filter-container::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .filter-container::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 4px;
+    }
+
+    .filter-container::-webkit-scrollbar-thumb {
+        background: #c1c1c1;
+        border-radius: 4px;
+    }
+
+        .filter-container::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+
+    /* Card styling for filter container */
+    .filter-container .card {
+        border: none;
+        box-shadow: none;
+        margin: 0;
+    }
+
+    .filter-container .card-header {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border-bottom: 1px solid #dee2e6;
+        padding: 0.75rem 1rem;
+        border-radius: 8px 8px 0 0;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .filter-container .card-body {
+        padding: 1rem;
+        max-height: calc(400px - 60px); /* Subtract header height */
+        overflow-y: auto;
+    }
+
+/* Condition Groups */
+.condition-group {
+    border: 2px solid #e3f2fd;
+    border-radius: 8px;
+    margin: 15px 0;
+    background: #fafafa;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.group-header {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    padding: 10px 15px;
+    border-bottom: 1px solid #90caf9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px 6px 0 0;
+}
+
+.group-title {
+    font-weight: 600;
+    color: #1976d2;
+    font-size: 14px;
+}
+
+.group-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.group-conditions {
+    padding: 15px;
+}
+
+/* Group Operator (between groups) */
+.group-operator {
+    text-align: center;
+    margin: 15px 0;
+    position: relative;
+}
+
+.group-separator {
+    display: inline-block;
+    background: #fff;
+    padding: 5px 15px;
+    border: 2px solid #2196f3;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3);
+}
+
+.group-logical-operator {
+    border: none !important;
+    background: transparent !important;
+    font-weight: bold;
+    color: #1976d2;
+    font-size: 14px;
+    padding: 2px 8px;
+}
+
+/* Individual Filter Conditions */
+.filter-condition {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 10px 0;
+    background: #ffffff;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+    .filter-condition:hover {
+        border-color: #2196f3;
+        box-shadow: 0 2px 8px rgba(33, 150, 243, 0.2);
+    }
+
+/* Delete condition button */
+.delete-condition {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #f44336;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    z-index: 5;
+}
+
+    .delete-condition:hover {
+        background: #d32f2f;
+        transform: scale(1.1);
+    }
+
+/* Logical operator section (between conditions) */
+.condition-operator {
+    text-align: center;
+    margin: 10px 0;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+.condition-logical-operator {
+    border: 1px solid #4caf50 !important;
+    border-radius: 15px !important;
+    background: #e8f5e8 !important;
+    font-weight: bold;
+    color: #2e7d32;
+    font-size: 13px;
+    padding: 4px 12px;
+    min-width: 80px;
+}
+
+/* Between inputs styling */
+.between-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.between-separator {
+    font-weight: bold;
+    color: #6c757d;
+    padding: 0 5px;
+    background: #f8f9fa;
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+    min-width: 30px;
+    text-align: center;
+}
+
+/* Autocomplete Dropdown Styling */
+.autocomplete-container {
+    position: relative;
+}
+
+.autocomplete-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 0 0 4px 4px;
+}
+
+.autocomplete-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.2s ease;
+}
+
+    .autocomplete-item:hover {
+        background-color: #f5f5f5;
+    }
+
+    .autocomplete-item:last-child {
+        border-bottom: none;
+    }
+
+    .autocomplete-item.selected {
+        background-color: #e3f2fd;
+        color: #1976d2;
+    }
+
+/* Selected Values (Multi-select) */
+.selected-values {
+    margin-top: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.selected-tag {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid #90caf9;
+}
+
+.remove-tag {
+    background: #f44336;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+    .remove-tag:hover {
+        background: #d32f2f;
+    }
+
+/* Filter Actions */
+.filter-actions {
+    border-top: 1px solid #dee2e6;
+    padding: 15px 0 5px 0;
+    text-align: center;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: sticky;
+    bottom: 0;
+    background: #fff;
+    margin: 0 -1rem -1rem -1rem;
+    padding: 15px 1rem;
+    border-radius: 0 0 8px 8px;
+}
+
+    /* Button Enhancements */
+    .filter-actions .btn {
+        min-width: 120px;
+        font-weight: 500;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+    }
+
+.add-filter-btn {
+    background: linear-gradient(135deg, #2196f3 0%, #1976d2 100%);
+    border: none;
+    color: white;
+    box-shadow: 0 2px 4px rgba(33, 150, 243, 0.3);
+}
+
+    .add-filter-btn:hover {
+        background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(33, 150, 243, 0.4);
+    }
+
+.apply-filter-btn {
+    background: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
+    border: none;
+    color: white;
+    box-shadow: 0 2px 4px rgba(76, 175, 80, 0.3);
+}
+
+    .apply-filter-btn:hover {
+        background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(76, 175, 80, 0.4);
+    }
+
+.reset-filter {
+    background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+    border: none;
+    color: white;
+    box-shadow: 0 2px 4px rgba(255, 152, 0, 0.3);
+}
+
+    .reset-filter:hover {
+        background: linear-gradient(135deg, #f57c00 0%, #ef6c00 100%);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(255, 152, 0, 0.4);
+    }
+
+/* Add Group Button */
+.add-group-btn {
+    background: linear-gradient(135deg, #9c27b0 0%, #7b1fa2 100%);
+    border: none;
+    color: white;
+    box-shadow: 0 2px 4px rgba(156, 39, 176, 0.3);
+}
+
+    .add-group-btn:hover {
+        background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(156, 39, 176, 0.4);
+    }
+
+/* Form Controls */
+.filter-container .form-control,
+.filter-container .form-select {
+    padding: 8px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    color: #555;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .filter-container .form-select:focus,
+    .filter-container .form-control:focus {
+        border-color: #2196f3;
+        outline: 0;
+        box-shadow: 0 0 0 0.2rem rgba(33, 150, 243, 0.25);
+    }
+
+/* Labels */
+.filter-container .form-label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #495057;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .filter-container {
+        max-height: 300px;
+    }
+
+    .between-inputs {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-actions {
+        flex-direction: column;
+    }
+
+        .filter-actions .btn {
+            margin: 2px 0;
+            min-width: 100%;
+        }
+
+    .group-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .group-actions {
+        justify-content: center;
+    }
+}
+
+/* Animation for condition addition */
+.filter-condition {
+    animation: slideIn 0.3s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading state */
+.filter-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+    .filter-loading::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(255, 255, 255, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+/* Empty state */
+.filter-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6c757d;
+    font-style: italic;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+    .filter-empty-state i {
+        font-size: 48px;
+        color: #dee2e6;
+        margin-bottom: 15px;
+    }
+
+/* Compact Mode for Smaller Screens */
+@media (max-height: 600px) {
+    .filter-container {
+        max-height: 250px;
+    }
+
+    .filter-condition {
+        padding: 10px;
+        margin: 5px 0;
+    }
+
+    .group-conditions {
+        padding: 10px;
+    }
+}

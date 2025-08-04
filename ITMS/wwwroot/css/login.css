@@ -1,0 +1,68 @@
+﻿@import url('root.css');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+    height: 100%;
+}
+
+.image-container {
+    background: url('../logo/truck.png') lightgray no-repeat center center;
+    background-size: cover;
+}
+
+.login-content {
+    background: var(--Neutral-8);
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+    .login-content h2 {
+        margin: 0;
+        font-size: 24px;
+        color: var(--Green-500);
+        text-align: left;
+        font-family: Inter, sans-serif;
+        font-weight: 800;
+        text-transform: uppercase;
+    }
+
+    .login-content h3 {
+        margin: 10px 0 20px;
+        font-size: 18px;
+        color: var(--Neutral-3);
+        text-align: left;
+        font-family: Inter, sans-serif;
+        font-weight: 300;
+        text-transform: uppercase;
+    }
+
+
+.login-container {
+    flex: 1;
+    background-color: var(--Background-Color-Light);
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .image-container, .login-container {
+        flex: none;
+        width: 100%;
+    }
+
+    .image-container {
+        height: 200px;
+    }
+
+    .login-content {
+        max-width: 90%;
+    }
+}
